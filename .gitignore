@@ -1,0 +1,13 @@
+node_modules/
+.next/
+out/
+agent-session.jsonl
+build-activity.log
+usage.json
+craft.json
+feed.json
+capture/
+checks/
+inbox/
+investigation.cany/
+reference/
